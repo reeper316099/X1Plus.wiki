@@ -27,16 +27,17 @@ Make sure that your printer has the latest version of Bambu Lab's Official Roota
 * On your printer, enable root SSH access.  Go to ![image](https://github.com/X1Plus/X1Plus/assets/43738861/0c8d277a-b749-44c3-b256-f8e3f46ba3ad) -> **General**, and write down the **Access Code**; this is your LAN access code.  Then, tap on **Third Party Firmware Plan**, and follow the directions to unlock your printer's firmware.  The **General** tab should look as shown below.
 
 
-<img width="640"alt="a88887c7-e227-4654-b67f-1d6761c6d9f3" src="https://github.com/user-attachments/assets/fbe5e3ab-9843-416c-a15f-780f96780517" />
+<img width="640" alt="a88887c7-e227-4654-b67f-1d6761c6d9f3" src="https://github.com/user-attachments/assets/fbe5e3ab-9843-416c-a15f-780f96780517" />
+
 * Write down your root SSH password.  If it is difficult to distinguish between "1"s, "I"s, "l"s, "O"s, and "0"s, consider resetting the password until you get one that is easier to read!  The root SSH password screen should look as shown below.
 
-<p align="center"><img src="images/8e4467fa-50a0-4823-9400-9557f97e648d.png" width=438 /></p>
+<img width="438" alt="8e4467fa-50a0-4823-9400-9557f97e648d" src="https://github.com/user-attachments/assets/8a7af01c-1109-4f66-9b98-035518a049c8" />
 
 You can now proceed to starting the X1Plus installation process.
 
 ## Start the X1Plus Installer on your computer
 
-<img align="right" src="images/6812eef8-8fab-4156-92ee-ba573438230a.png" width=546>
+<img align="right" img width="546" alt="6812eef8-8fab-4156-92ee-ba573438230a" src="https://github.com/user-attachments/assets/06a9bd48-f660-4620-bf93-c0ea90bb852d" />
 
 * Before you start the installer, **make sure that you have closed all slicer software, including Bambu Studio and Orca Slicer**.  If you do not, the installer may fail to start, or may fail to detect your printer. 
 * Unpack the installer bundle as appropriate for your computer, and launch the installer binary.  (On macOS, the installer has a code signature, and should launch without trouble.  On Windows, it does not, and you may need to override your system's security settings.)
@@ -49,33 +50,33 @@ You can now proceed to starting the X1Plus installation process.
 
 * The X1Plus installation software should start on your printer, and the following screen should display, with information about the version of X1Plus firmware that is being installed.  Make sure that it displays the same version here as the one you downloaded, and then press the green install button at the bottom.
 
-<p align="center"><img src="images/037c7ee5-cab9-4e37-842e-e21788762c81.png" width=640></p>
+<p align="center"><img width="640" alt="image" src="https://github.com/user-attachments/assets/17da6390-8c1f-4d2e-8cef-47b3633bf941" /></p>
 
 * A confirmation screen will appear.  Read it carefully.  If you choose "Yes!  Install X1Plus!", the installation onto your printer and SD card will begin.
 
-<p align="center"><img src="images/c573451a-6bb9-4421-83d0-29250b367478.png" width=640></p>
+<p align="center"><img width="640" alt="image" src="https://github.com/user-attachments/assets/ffaad70f-0f9b-4c7a-8bb7-be56b48d4a64" /></p>
 
 * A prompt will appear to download the base firmware from Bambu Lab servers.  (Although installing X1Plus offline after rooting your printer is technically possible, it is not an officially supported flow right now.)  Tap "yes" to begin the download.
 
-<p align="center"><img src="images/465034bc-6e37-4bfd-b3fd-6938b5ea5753.png" width=640></p>
+<p align="center"><img width="640" alt="image" src="https://github.com/user-attachments/assets/3f323b5d-cdbf-4941-b022-411926799bfc" /></p>
 
 * The firmware will download, and then the rest of the installation process will continue.  The following steps take quite a few minutes, so don't worry -- just be patient! 🙂 You can also monitor the installation progress from the computer-based installer.
 
-<p align="center"><img src="images/9b228b9b-d5a4-4d3a-8a90-4e3cafa0387a.png" width=640></p>
+<p align="center"><img width="640" alt="image" src="https://github.com/user-attachments/assets/76cbdce8-cb67-4e87-97fa-f44f0a6cd419" /></p>
 
 * Installation should complete!  Tap on the "Reboot" button or power cycle your printer to boot into the X1Plus firmware.
 
-<p align="center"><img src="images/078644dd-2917-4733-9dc8-7e3db9955118.png" width=640></p>
+<p align="center"><img width="640" alt="image" src="https://github.com/user-attachments/assets/b618b99b-cd8b-40c0-bee3-d41ab5a51349" /></p>
 
 ## Booting into X1Plus for the first time
 
 After your printer reboots, you should see the following boot screen.  At this point you can boot the X1Plus firmware from the SD card (or wait for the timer to count down).  This screen also provides access to the [advanced boot menu](User-Manual#bootloader-menu) if you need it in the future.
 
-<p align="center"><img src="images/58ee8825-be10-4d89-ae4e-d16539552b85.png" width=640></p>
+<p align="center"><img width="640" alt="image" src="https://github.com/user-attachments/assets/33594809-af08-41a8-b8d6-6f8c2595ed04" /></p>
 
 If your installation is successful, the printer should load X1Plus.  (It may take a minute or two to start up.) Enjoy your enhanced printer firmware!
 
-<p align="center"><img src="images/a9165ae5-4e8b-4ee2-8bcc-b02ee74d3ed9.png" width=640></p>
+<p align="center"><img width="640" alt="image" src="https://github.com/user-attachments/assets/24c55ee7-8759-46cb-8fda-57a45c1876bb" /></p>
 
 # Troubleshooting
 
@@ -85,13 +86,13 @@ If your installation is successful, the printer should load X1Plus.  (It may tak
 
 * **Incorrect firmware version.** The X1Plus installer only supports installation on Official Rootable Firmware. [Please enroll your printer and install a compatible firmware version](#unlock-your-printer-and-get-your-access-codes).
 
-<p align="center"><img src="images/0b2d20ca-2bb3-4774-9060-03b0efc2f7ee.png" width=60%></p>
+<p align="center"><img width="60%" alt="image" src="https://github.com/user-attachments/assets/3b570fb8-0801-4724-aa0a-f6e61f16fe49" /></p>
 
 * **Issues with discovery or LAN code denied.** If you cannot proceed in the installer after entering your LAN code, and you have already closed any slicers that are open, log out of your Bambu account on the touchscreen, log back in, and reboot the printer. Additionally, The installer uses MQTT to initiate certain steps of X1Plus' installation, so please also ensure that any applications you use that send MQTT commands to the device are disabled during installation.
 
 * **X1Plus is already installed.** If you are looking to update X1Plus, please follow [the upgrade guide in the X1Plus User Manual](User-Manual#upgrading-x1plus).
 
-<p align="center"><img src="images/e6d6984d-7b21-42fe-a8fe-12269d003fa0.png" width=60%></p>
+<p align="center"><img width="60%" alt="image" src="https://github.com/user-attachments/assets/4d3e38fb-95e7-4454-8206-e36401206c85" /></p>
 
 * **ECONNRESET.** This is typically caused by a noisy/unreliable WiFi environment. If you can, try moving your printer closer to your router/AP (but not closer than 1m).<br />
 You can also try and use "WiFi compatibility mode" by clicking the *Install* button on the installer 10 times.
