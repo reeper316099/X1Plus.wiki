@@ -27,8 +27,7 @@ Make sure that your printer has the latest version of Bambu Lab's Official Roota
 * On your printer, enable root SSH access.  Go to ![image](https://github.com/X1Plus/X1Plus/assets/43738861/0c8d277a-b749-44c3-b256-f8e3f46ba3ad) -> **General**, and write down the **Access Code**; this is your LAN access code.  Then, tap on **Third Party Firmware Plan**, and follow the directions to unlock your printer's firmware.  The **General** tab should look as shown below.
 
 
-<p align="center"><img src="images/a88887c7-e227-4654-b67f-1d6761c6d9f3.png" width=640 /></p>
-
+<img width="640"alt="a88887c7-e227-4654-b67f-1d6761c6d9f3" src="https://github.com/user-attachments/assets/fbe5e3ab-9843-416c-a15f-780f96780517" />
 * Write down your root SSH password.  If it is difficult to distinguish between "1"s, "I"s, "l"s, "O"s, and "0"s, consider resetting the password until you get one that is easier to read!  The root SSH password screen should look as shown below.
 
 <p align="center"><img src="images/8e4467fa-50a0-4823-9400-9557f97e648d.png" width=438 /></p>
