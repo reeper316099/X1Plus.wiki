@@ -45,7 +45,7 @@ We would recommend still reading the guides and documentation from Bambu Lab eve
 ### General -> Firmware Version
 In this screen you can see all of the firmware versions for individual components of the machine. You can tap on each item for more information and to see the hardware revision for that component (if applicable).
 
-<img src="images/53cd32f8-6164-43a9-a113-1288664ec6ea.png" width=60%>
+<img width="60%" alt="image" src="https://github.com/user-attachments/assets/3cce18cb-bafc-4638-b592-f9df1556c454" />
 
 #### Over-the-air updates (version 2.0 and up)
 
@@ -74,13 +74,14 @@ The screen lock provides a low-security anti-tamper option for curious hands, pu
   - Once you've set a passcode, you can unset it by clicking to set it again and not entering a code.
   - If you ever forget your screen lock passcode, you can reset it using the ‘Reset X1Plus settings’ in the bootloader menu.
 
-<img src="images/8d9563e6-6983-49a9-b078-eeb16ca2638c.png" width=60%>
+<img width="50%" alt="image" src="https://github.com/user-attachments/assets/886e33da-0037-460e-b4d1-ad3c0d82393d" />
 
 ### General -> Device Info
 - In here you can see various statistics for your printer and AMS units (if attached). This data can be helpful when determining when to replace the consumables within your AMS.
 - You can also tell your printer that you've lubricated your lead screws (even if you haven't and you're called Joel)
 
-<img src="images/77ed4ca1-2b79-4485-be08-4156a82ef288.png" width=60%>
+<img width="60%" alt="image" src="https://github.com/user-attachments/assets/451363e1-32ba-4000-8a97-a1b75432524f" />
+
 
 ### General -> LAN Access (2.0+)
 
@@ -96,36 +97,35 @@ This screen, introduced in X1Plus 2.0, provides configuration for your printer's
 This option allows you to toggle the WiFi driver that's loaded at startup. By default, X1Plus loads an updated WiFi driver that should improve compatibility over the OEM firmware's WiFi driver.  Most users should not have to change this setting; if changing this setting makes a difference in your printer's WiFi behavior, please file an [issue](https://github.com/X1Plus/X1Plus/issues) so that we're aware.
 
 ## Settings -> Tools
-<img src="images/5522d8eb-efe9-4f2d-a043-3f5964dcaaa8.png" width=60%>
+<img width="60%" alt="image" src="https://github.com/user-attachments/assets/3d608117-6e6d-429a-b3a2-792a0215d857" />
 
 ### Tools -> Bed Mesh Calibration
 On this page you can run a bed mesh calibration routine (in a similar manner to you can on OEM firmware before a print), but you can also then visualise the measured data to assist with tramming or to establish whether there your bed is warped.
 If this routine shows that your bed is out of tram, you can run the guided tramming routine to level correct this. This may be needed after the replacement of a heatbed sensor, or a complete bed.
 
-<img src="images/5830a98d-cbce-4a5d-ba51-71ef0ba7f608.png" width=60%>
+<img width="60%" alt="image" src="https://github.com/user-attachments/assets/6c392605-7eb2-45aa-811d-0bef68c88381" />
 
-
-<img src="images/89da33a5-20be-4f35-9445-8dd1abfd126d.png" width=60%>
+<img width="60%" alt="image" src="https://github.com/user-attachments/assets/fd052cf2-16df-42d2-af25-227e22a0a4e1" />
 
 
 ### Tools -> Vibration Compensation
 The Vibration Compensation (also known as input shaper) is used to identify resonant frequencies in the printer’s motion system and apply a shaped output of the printers movements in order to reduce ‘ghosting’ on prints. Calibration is done automatically and the data is exported and viewed as a graph. Major shifts in resonant frequencies without relocation can indicate that your printer requires maintenance. The compensation routine within the custom firmware uses a slightly altered frequency range vs stock firmware because this altered range appears to result in a greater calibration success rate.
 
-<img src="images/2bab5c48-c819-4cf1-a5e6-1fe5b81dbba4.png" width=60%>
+<img width="60%" alt="image" src="https://github.com/user-attachments/assets/bc35e0ce-0332-47d7-9b77-c84ddf847358" />
 
-<img src="images/9adca155-c337-465d-8bff-abb663eb1784.png" width=60%>
+<img width="60%" alt="image" src="https://github.com/user-attachments/assets/f059ca95-75c4-449f-837d-35e360756515" />
 
 ### Tools -> On-Screen Console
 This is a built-in terminal providing root shell access to the printer via on-screen keyboard, as well as a console for sending live G-Code commands.
 As all shell commands are sent as root, it's quite easy to cause irrecoverable damage to the printer firmware, so be very careful.
 
-<img src="images/d9959ae8-feed-4201-b843-177dcf95976f.png" width=60%>
+<img width="60%" alt="image" src="https://github.com/user-attachments/assets/b1f6ca0a-4d25-4132-ba37-55d393c668a4" />
 
-<img src="images/1f45797a-5b56-44e7-a3cb-044fc2b2a612.png" width=60%>
+<img width="60%" alt="image" src="https://github.com/user-attachments/assets/45e3c682-5faa-4c95-b93c-eb086c3aac44" />
 
 
 ## Hardware
-<img src="images/6f17d566-b424-4aee-9767-bfaab71ca8af.png" width=60%>
+<img width="60%" alt="image" src="https://github.com/user-attachments/assets/2ba7d9d7-d9ab-4301-b80a-55f986ae2bf5" />
 
 ### Hardware -> Interface
 Here you can re-map the physical buttons on the top of the printer to perform custom actions. 
@@ -206,7 +206,7 @@ VNC control of your printer permits remote control of functions that are only ac
 SSH login to the printer and run the script 
 ` /usr/bin/start_bbl_screen_vnc.sh ` and you can connect to the printer with a VNC client on the default port 5900. Screen responsiveness will be relatively slow due to the slow wifi speed, although this is still improved compared to stock firmware.
 
-<img src="images/08239947-6ee3-413d-a6ac-6ae1331791c2.png" width=60%>
+<img width="60%" alt="image" src="https://github.com/user-attachments/assets/de5b3d89-b73b-4f43-b52d-eb686ab92c52" />
 
 ## VNC control (version 2.0 and up)
 
@@ -219,7 +219,7 @@ X1Plus will accept and use NTP time servers provided to it via DHCP option 42.
 You can use the command `ntpq -p` from the terminal to confirm that this is working.
 Correct time is not critically important on the X1 series of printers, but without it, anything that gives a time (eg. calibration results) may not display correctly. A local network NTP server can facilitate correct time without giving the printer direct access to the internet.
 
-<img src="images/db2b44bb-21aa-42ec-8cab-ccccf1e97c59.png" width=60%>
+<img width="60%" alt="image" src="https://github.com/user-attachments/assets/4628ad58-718f-4a79-850a-bff4eb3c2e89" />
 
 ## SMB mount support (X1Plus 1.1 and up)
 The AP can access windows fileshares and mount them locally.
@@ -248,7 +248,7 @@ Information how to configure wireguard can be found here: https://www.wireguard.
 
 ## Bootloader Menu
 
-<img src="images/b329a34a-8aa9-4284-a0c8-72c6e126ada5.png" width=60%>
+<img width="60%" alt="image" src="https://github.com/user-attachments/assets/1ce505ee-7ab6-4cb0-957d-b0e19335e59c" />
 
 - Start X1Plus from SD card
   - Loads the X1Plus you have installed on the currently inserted SD card
@@ -256,27 +256,27 @@ Information how to configure wireguard can be found here: https://www.wireguard.
 - Start X1Plus installer
   - The preferred method for upgrading your X1Plus installations. Place the latest .x1p file in the root of the SD card and use this option.
 
-<img src="images/0c12415d-3c27-48a7-9427-9a7a5298770b.png" width=60%>
+<img width="60%" alt="image" src="https://github.com/user-attachments/assets/64505d46-36c9-46c1-bcb7-8dba2adc5497" />
 
 - Reset X1Plus Settings
   - Resets X1Plus-specific configuration settings to default. For example resets the screen lock PIN.
 
-<img src="images/aaa2f0a7-a4ff-4a2b-8ca9-d120e7622cb1.png" width=60%>
+<img width="60%" alt="image" src="https://github.com/user-attachments/assets/9d6a2131-cce3-485b-ab66-e79cff455ebb" />
 
 - Emergency Recovery Console
   - Starts up a number of features (ssh, serial console, etc) intended to allow troubleshooting and repair of a broken X1Plus bootloader. EXTREMELY DANGEROUS! It is very possible to permanently brick your printer using the recovery console.
 
-<img src="images/28be6201-faf4-42f2-9938-b8806350fe45.png" width=60%>
+<img width="60%" alt="image" src="https://github.com/user-attachments/assets/782ac226-70d4-4845-aa1d-9ba8d455689c" />
 
 - Start built-in firmware with updater disabled
   - If you absolutely need to boot into the OEM firmware, this option will try to disable the OEM update function to prevent inadvertently erasing the bootloader and losing your ability to run or install X1Plus. Still, tread with extreme caution when running the OEM firmware, operating in LAN mode and avoiding use of Bambu Handy is still highly recommended.
 
-<img src="images/e0cc77fd-85c0-48e3-ad06-0c5700797ff9.png" width=60%>
+<img width="60%" alt="image" src="https://github.com/user-attachments/assets/95bfac51-c7a4-4b2c-9bac-c54d8b248158" />
 
 - Start built-in firmware unmodified
   - Can be dangerous if you intend to retain your ability to run or install X1Plus. Not generally recommended.
 
-<img src="images/297594c2-a8c7-42f8-9f01-b3a92c6ce450.png" width=60%>
+<img width="60%" alt="image" src="https://github.com/user-attachments/assets/e34b74ff-bcd8-473d-a57e-48176affd8f9" />
 
 ## Bootloader Bypass
 
