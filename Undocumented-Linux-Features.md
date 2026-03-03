@@ -13,7 +13,7 @@ Executing the script located at `/usr/bin/camera_debug.sh` enables real-time vie
 
 Currently, this feature may not seem very useful. However, it holds potential for creating interesting timelapses or videos in the future.
 
-<img src="images/edba89d9-1e97-4b5e-84c3-eb8ee23e88bf.jpg" width=30%>
+<img width="30%" alt="image" src="https://github.com/user-attachments/assets/2bd19bd5-0de3-4109-a815-16e72403f7ba" />
 
 ## Screen service restart
 
@@ -64,8 +64,8 @@ To enable this on your device, open up SSH and use the X1Plus settings CLI to ch
 
 This is what this looks like on the X1 Carbon, with both of these keys saved in settings*:
 
-<img src="images/318655808-97c5665f-342c-472b-8a8d-5640a51ffb43.png" width=45%>
-<img src="images/318675893-fd1126f5-5641-4d8d-91eb-e55b093ec80a.png" width=45%>
+<img width="45%" alt="image" src="https://github.com/user-attachments/assets/2d130ad1-93f5-44b8-8c8a-2eaa292dac58" />
+<img width="45%" alt="image" src="https://github.com/user-attachments/assets/6941d1b9-212a-4560-afaf-65fce7ffd213" />
 
 
 Home image: calib_14.jpg; Print image: lightline_15.jpg
