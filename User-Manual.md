@@ -1,6 +1,6 @@
 Your new community enhanced experience for X1 and X1 Carbon printers
 
-<img src="images/a9165ae5-4e8b-4ee2-8bcc-b02ee74d3ed9.png" width=60%>
+<img width="60%" alt="image" src="https://github.com/user-attachments/assets/4b4e0156-86f6-4810-9a98-bdd3eb158561" />
 
 
 # Important Information
